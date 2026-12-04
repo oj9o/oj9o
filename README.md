@@ -16,16 +16,9 @@ I checked the scoring rule with an intentionally wrong answer that reused those 
 
 ## 🚀 Featured Projects
 
-### ✈️ Airport AI Operations Agent
-🔗 Link: https://github.com/oj9o/airport-ai-operations-agent
+### 🛫 Runway Risk Detection Prototype
 
-- AI-powered airport operations assistant built using Generative AI and Agentic AI concepts
-- Demonstrates Retrieval-Augmented Generation (RAG) workflows for aviation operations support
-- Integrates operational knowledge retrieval and intelligent response generation
-- Supports airport-related decision-making and operational awareness use cases
-- Built using Python, Streamlit, LangChain concepts, vector databases, and LLM technologies
-- Showcases practical application of AI agents in aviation and enterprise environments
-- Combines Generative AI, retrieval systems, operational intelligence, and intelligent automation
+I used YOLOv8n and a small set of scoring rules to explore how objects in a video become runway alerts. The repository includes a synthetic clip and a replay that runs with Python alone. Eight tests passed, including a check that compares scores across all 24 frames at two different scene hours. [Demo, tests and review criteria](https://github.com/oj9o/runway-ai-system)
 
 ---
 
@@ -43,16 +36,9 @@ I checked the scoring rule with an intentionally wrong answer that reused those 
 
 ---
 
-### 🛫 AI-Powered Runway Risk Detection System
-🔗 Link: https://github.com/oj9o/runway-ai-system
+### ✈️ Airport Operations Report Prototype
 
-- Real-time object detection using YOLOv8
-- Risk scoring and decision-making system (LOW / MEDIUM / CRITICAL)
-- Detects runway conflicts and uncertain objects
-- Visual heatmap for risk zones
-- Includes decision intelligence layer for real-world risk simulation
-- Combines computer vision with decision intelligence for safety-critical environments
-- Designed for aviation safety monitoring and runway risk awareness
+A short Python script formats an incident description and a fixed follow-up checklist into a draft report. The weather-delay example runs from the command line using only the standard library. [Example and source code](https://github.com/oj9o/airport-ai-operations-agent)
 
 ---
 
