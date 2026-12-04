@@ -1,12 +1,18 @@
 # Mouza AlDarmaki | Applied AI
 
-My work spans computer vision, aviation operations, and AI evaluation. One question I’ve turned into an open-source benchmark is whether an AI agent can tell what a maintenance planner actually knew at the time of a decision.
+My work spans computer vision, aviation operations, and AI evaluation.
 
 ## Selected Open-Source Work
 
 - **IBM AssetOpsBench** — Designed a benchmark scenario that tests whether an AI agent uses only sensor readings available at the time of a maintenance decision. [Pull request #741](https://github.com/IBM/AssetOpsBench/pull/741)
 - **AWS Labs GluonTS** — Wrote a regression test that checks whether saving and reloading a TiDE forecasting model preserves its quantile predictions. [Pull request #3376](https://github.com/awslabs/gluonts/pull/3376)
 - **Microsoft VS Code Python** — Proposed a fix that preserves test IDs when the Python extension rediscovers nested tests. [Pull request #26330](https://github.com/microsoft/vscode-python/pull/26330)
+
+### Case study: what did the planner know at the time?
+
+When a maintenance planner filed a work order about a suspected chiller fault, were there any recent sensor readings they could have checked? I traced the order to the sensor named in its description. Its previous 24 hours contained **zero readings** when the report was filed and **96** at a later review.
+
+I checked the scoring rule with an intentionally wrong answer that reused those 96 readings at the earlier date. The evaluator rejected it. The scenario tests whether an agent respects the evidence available at the time of a decision. [Scenario and regression test](https://github.com/IBM/AssetOpsBench/pull/741/files)
 
 ## 🚀 Featured Projects
 
