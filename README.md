@@ -1,6 +1,20 @@
 # Mouza AlDarmaki | Applied AI
 
-My work spans computer vision, aviation operations, and AI evaluation.
+I work on computer vision, aviation operations and AI evaluation. I’m studying applied AI at MBZUAI. Here are three projects you can run and the decisions behind them.
+
+## 🚀 Featured Projects
+
+### Will a late departure become a late arrival?
+
+I compared two ways to estimate arrival delay at the moment a flight leaves the gate. On 53,991 held-out NYC flights, adding route history produced 136 fewer false alerts and missed 180 more late arrivals at the same threshold. The trained model runs locally with Python. [Try a forecast and inspect the trade-off](https://github.com/oj9o/arrival-delay-at-departure)
+
+### Can a flight briefing support its claims?
+
+A gate change can be observed before anyone publishes it. This benchmark checks which gate a briefing could have reported at a particular time and which source supports that answer. Using the latest record regardless of time passed 5 of 14 synthetic cases. The cutoff-aware reference passed all 14. [Run the cases or score another system](https://github.com/oj9o/airport-ai-operations-agent)
+
+### 🛫 Runway Risk Detection Prototype
+
+A synthetic clip shows how YOLOv8n detections become runway alerts. Eight tests cover scoring and include an end-to-end check across 24 frames. The repository also describes what would need measuring on real footage before a field trial. [Watch the demo and inspect the tests](https://github.com/oj9o/runway-ai-system)
 
 ## Selected Open-Source Work
 
@@ -14,65 +28,12 @@ When a maintenance planner filed a work order about a suspected chiller fault, w
 
 I checked the scoring rule with an intentionally wrong answer that reused those 96 readings at the earlier date. The evaluator rejected it. The scenario tests whether an agent respects the evidence available at the time of a decision. [Scenario and regression test](https://github.com/IBM/AssetOpsBench/pull/741/files)
 
-## 🚀 Featured Projects
+## Other projects
 
-### 🛫 Runway Risk Detection Prototype
-
-I used YOLOv8n and a small set of scoring rules to explore how objects in a video become runway alerts. The repository includes a synthetic clip and a replay that runs with Python alone. Eight tests passed, including a check that compares scores across all 24 frames at two different scene hours. [Demo, tests and review criteria](https://github.com/oj9o/runway-ai-system)
-
----
-
-### 🚨 Airport Operations Intelligence Platform
-🔗 Link: https://github.com/oj9o/airport-operations-intelligence-platform
-
-- AI-powered airport incident analysis and operational decision-support platform
-- Classifies airport incidents and assesses operational risk levels
-- Generates executive briefings and passenger communication drafts automatically
-- Visualizes operational impact across airport departments through interactive dashboards
-- Supports aircraft accidents, security incidents, airspace closures, weather events, medical emergencies, and flight delays
-- Includes risk scoring, priority assignment (P1–P4), and operational KPI monitoring
-- Built using Python, Streamlit, OpenAI API, Pandas, and Plotly
-- Combines Generative AI, operational intelligence, risk assessment, and decision-support workflows
-
----
-
-### ✈️ Airport Operations Report Prototype
-
-A short Python script formats an incident description and a fixed follow-up checklist into a draft report. The weather-delay example runs from the command line using only the standard library. [Example and source code](https://github.com/oj9o/airport-ai-operations-agent)
-
----
-
-### 🔐 Smart Data Protection & Risk Analysis System
-🔗 Link: https://github.com/oj9o/smart-data-protection-risk-analysis-pro
-
-- Built a system to detect suspicious login behavior and reduce security risk exposure
-- Implements anomaly detection and operational security monitoring
-- Generates real-time alerts for faster incident response
-- Supports cybersecurity analytics and risk assessment workflows
-- Demonstrates practical AI applications in security operations
-
----
-### 📊 Insurance Cost Prediction using Machine Learning
-🔗 Link: https://github.com/oj9o/insurance-cost-prediction-ml-comparison 
-
-* Developed an end-to-end machine learning workflow to predict individual medical insurance charges.
-* Performed exploratory data analysis (EDA), data preparation, and feature engineering on a real-world insurance dataset.
-* Built and compared Linear Regression and Random Forest Regression models to evaluate predictive performance.
-* Assessed model accuracy using MAE, RMSE, and R² performance metrics.
-* Identified smoking, age, and BMI as the most influential factors affecting insurance charges through statistical analysis and feature importance.
-* Demonstrated that Random Forest outperformed Linear Regression, achieving higher prediction accuracy and better overall model performance.
-* Implemented using R, statistical modeling, data visualization, and machine learning techniques.
-
----
-
-### 📊 AI Data Analysis Project
-🔗 Link: https://github.com/oj9o/ai-data-analysis-project
-
-- Developed Python-based data analysis and visualization workflows
-- Performed data cleaning, transformation, and exploratory data analysis
-- Built analytical dashboards and visual reporting tools
-- Generated insights to support data-driven decision-making
-- Demonstrates practical analytics and business intelligence skills
+- [Airport operations intelligence platform](https://github.com/oj9o/airport-operations-intelligence-platform)
+- [Insurance cost prediction and model comparison](https://github.com/oj9o/insurance-cost-prediction-ml-comparison)
+- [Smart data protection and risk analysis](https://github.com/oj9o/smart-data-protection-risk-analysis-pro)
+- [Data analysis with Python](https://github.com/oj9o/ai-data-analysis-project)
 
 ## Tools I Use
 
