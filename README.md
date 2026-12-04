@@ -1,31 +1,13 @@
-# AI Systems Engineer | Generative AI | Intelligent Automation | Builder
+# Mouza AlDarmaki | Applied AI
 
-🚀 Building intelligent systems that transform data into decisions.
+My work spans computer vision, aviation operations, and AI evaluation. One question I’ve turned into an open-source benchmark is whether an AI agent can tell what a maintenance planner actually knew at the time of a decision.
 
-Hi 👋 I'm Mouza AlDarmaki
+## Selected Open-Source Work
 
-I design and build AI-powered solutions that combine machine intelligence, automation, analytics, and real-world problem solving.
+- **IBM AssetOpsBench** — Designed a benchmark scenario that tests whether an AI agent uses only sensor readings available at the time of a maintenance decision. [Pull request #741](https://github.com/IBM/AssetOpsBench/pull/741)
+- **AWS Labs GluonTS** — Wrote a regression test that checks whether saving and reloading a TiDE forecasting model preserves its quantile predictions. [Pull request #3376](https://github.com/awslabs/gluonts/pull/3376)
+- **Microsoft VS Code Python** — Proposed a fix that preserves test IDs when the Python extension rediscovers nested tests. [Pull request #26330](https://github.com/microsoft/vscode-python/pull/26330)
 
-My interests span across:
-
-- 🤖 Generative AI & Large Language Models
-- 🧠 Agentic AI Systems
-- 🔎 Retrieval-Augmented Generation (RAG)
-- 📊 Intelligent Analytics & Decision Support
-- ⚙️ Automation & AI Workflows
-- 🛡️ Cybersecurity & Risk Intelligence
-- 🌍 Real-World AI Applications
-
-I enjoy taking ideas from concept to working prototypes and exploring how AI can improve the way people, organizations, and systems make decisions.
-
-📍 UAE
-
-## 🧠 What I Do
-- Build AI systems for operational intelligence, risk assessment, and decision support
-- Design decision-making layers for AI models  
-- Develop computer vision applications for safety and monitoring  
-- Apply AI in cybersecurity and aviation scenarios
-  
 ## 🚀 Featured Projects
 
 ### ✈️ Airport AI Operations Agent
@@ -99,38 +81,7 @@ I enjoy taking ideas from concept to working prototypes and exploring how AI can
 - Built analytical dashboards and visual reporting tools
 - Generated insights to support data-driven decision-making
 - Demonstrates practical analytics and business intelligence skills
-  
-## 🎯 Focus Areas
 
-- Generative AI & Agentic AI Systems
-- Retrieval-Augmented Generation (RAG)
-- Operational Intelligence & Decision Support
-- Aviation AI & Risk Assessment
-- Computer Vision for Safety-Critical Systems
-- Cybersecurity Analytics & Threat Detection
-- Intelligent Automation & AI Workflows
+## Tools I Use
 
-## 🚀 Technical Skills
-
-- Python Development
-- Large Language Models (LLMs)
-- AI Agents & Decision Intelligence
-- Data Analytics & Visualization
-- Machine Learning Applications
-- Risk Assessment Systems
-- Dashboard Development
-- API Integration
-
-## ⚡ Technologies & Frameworks
-
-- Python
-- OpenAI API
-- Streamlit
-- LangChain
-- ChromaDB
-- YOLOv8
-- OpenCV
-- Pandas
-- NumPy
-- Plotly
-- Git & GitHub
+Python · OpenAI API · Streamlit · LangChain · ChromaDB · YOLOv8 · OpenCV · Pandas · NumPy · Plotly · Git & GitHub
