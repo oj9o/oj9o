@@ -18,6 +18,7 @@ A synthetic clip shows how YOLOv8n detections become runway alerts. Eight tests 
 
 ## Selected Open-Source Work
 
+- **Canonical Inference Snaps** — Updated the CLI guide to cover engine and model selection, output formats, and snap service commands. [Pull request #459](https://github.com/canonical/inference-snaps/pull/459)
 - **IBM AssetOpsBench** — Designed a benchmark scenario that tests whether an AI agent uses only sensor readings available at the time of a maintenance decision. [Pull request #741](https://github.com/IBM/AssetOpsBench/pull/741)
 - **AWS Labs GluonTS** — Wrote a regression test that checks whether saving and reloading a TiDE forecasting model preserves its quantile predictions. [Pull request #3376](https://github.com/awslabs/gluonts/pull/3376)
 - **Microsoft VS Code Python** — Proposed a fix that preserves test IDs when the Python extension rediscovers nested tests. [Pull request #26330](https://github.com/microsoft/vscode-python/pull/26330)
