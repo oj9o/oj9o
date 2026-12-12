@@ -1,8 +1,16 @@
 # Mouza AlDarmaki | Applied AI
 
-I work on computer vision, aviation operations and AI evaluation. I’m studying applied AI at MBZUAI. Here are three projects you can run and the decisions behind them.
+I work on computer vision, aviation operations and AI evaluation. I’m studying applied AI at MBZUAI.
+
+## IBM Granite · Open-source contribution
+
+I fixed a bug in FlowState that made forecast intervals too narrow. The code was calculating quantiles twice. My fix preserves the model’s original predictions, and I added two regression tests to catch the issue.
+
+The maintainers [merged my fix](https://github.com/ibm-granite/granite-tsfm/pull/566) and [reported an improvement on GIFT-Eval](https://github.com/ibm-granite/granite-tsfm/pull/566#pullrequestreview-6241540593), with CRPS dropping from **0.487 to 0.481**.
 
 ## 🚀 Featured Projects
+
+Here are three projects you can run and the decisions behind them.
 
 ### Will a late departure become a late arrival?
 
