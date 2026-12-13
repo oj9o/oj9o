@@ -2,7 +2,13 @@
 
 I work on computer vision, aviation operations and AI evaluation. I’m studying applied AI at MBZUAI.
 
-## IBM Granite · Open-source contribution
+## Merged open-source contributions
+
+### NVIDIA CUDA-Q Pulse
+
+I added six runnable examples to the Python API documentation. They show how to compile, schedule and reload a quantum pulse program. I verified that the reloaded program produced the same schedule and simulated level-1 population as the original. [Merged PR #939](https://github.com/NVIDIA/cudaq-pulse/pull/939)
+
+### IBM Granite
 
 I fixed a bug in FlowState that made forecast intervals too narrow. The code was calculating quantiles twice. My fix preserves the model’s original predictions, and I added two regression tests to catch the issue.
 
