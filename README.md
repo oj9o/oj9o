@@ -1,4 +1,6 @@
-# Mouza AlDarmaki | Applied AI
+# Mouza AlDarmaki, PMP® | Applied AI
+
+**Project Management Professional (PMP®)** — Project Management Institute (PMI), certified December 2026.
 
 I work on computer vision, aviation operations and AI evaluation. I’m studying applied AI at MBZUAI.
 
