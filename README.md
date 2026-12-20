@@ -34,6 +34,8 @@ A synthetic clip shows how YOLOv8n detections become runway alerts. Eight tests 
 
 ## Selected Open-Source Work
 
+- **NVIDIA CUDA-Q Pulse — quantum simulation testing** — I proposed two regression cases for measurement-branch merging: equal durations with different drives, and delayed feedback. Both cases were included and credited to @oj9o in [draft PR #1133](https://github.com/NVIDIA/cudaq-pulse/pull/1133), following the [design discussion #874](https://github.com/NVIDIA/cudaq-pulse/issues/874). The implementation is still under review.
+
 - **Canonical Inference Snaps** — Updated the CLI guide to cover engine and model selection, output formats, and snap service commands. [Pull request #459](https://github.com/canonical/inference-snaps/pull/459)
 - **IBM AssetOpsBench** — Designed a benchmark scenario that tests whether an AI agent uses only sensor readings available at the time of a maintenance decision. [Pull request #741](https://github.com/IBM/AssetOpsBench/pull/741)
 - **AWS Labs GluonTS** — Wrote a regression test that checks whether saving and reloading a TiDE forecasting model preserves its quantile predictions. [Pull request #3376](https://github.com/awslabs/gluonts/pull/3376)
