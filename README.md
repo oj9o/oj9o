@@ -6,6 +6,10 @@ I work on computer vision, aviation operations and AI evaluation. I’m studying
 
 ## Merged open-source contributions
 
+### AWS Labs — Keys & Values
+
+I added a CPU regression test that compares trainable-parameter gradients against full-sequence PyTorch autograd. It checks how checkpoint precision affects gradient error while keeping the reference weights, tokens and loss fixed. The contribution was approved and merged after all three GitHub checks passed. [Merged PR #213](https://github.com/awslabs/keys_values/pull/213)
+
 ### NVIDIA CUDA-Q Pulse
 
 I added six runnable examples to the Python API documentation. They show how to compile, schedule and reload a quantum pulse program. I verified that the reloaded program produced the same schedule and simulated level-1 population as the original. [Merged PR #939](https://github.com/NVIDIA/cudaq-pulse/pull/939)
