@@ -6,6 +6,10 @@ I work on computer vision, aviation operations and AI evaluation. I’m studying
 
 ## Merged open-source contributions
 
+### NVIDIA NeMo AutoModel
+
+I added a typed contract for diffusion resolution-bucket records, enabled strict type checking, and added a regression test for bucket lookup identity without changing selection or crop behavior. NVIDIA’s maintainer approved and merged the contribution after all 82 GitHub checks passed. [Merged PR #5368](https://github.com/NVIDIA-NeMo/Automodel/pull/5368)
+
 ### AWS Labs — Keys & Values
 
 I added a CPU regression test that compares trainable-parameter gradients against full-sequence PyTorch autograd. It checks how checkpoint precision affects gradient error while keeping the reference weights, tokens and loss fixed. The contribution was approved and merged after all three GitHub checks passed. [Merged PR #213](https://github.com/awslabs/keys_values/pull/213)
@@ -19,6 +23,11 @@ I added six runnable examples to the Python API documentation. They show how to 
 I fixed a bug in FlowState that made forecast intervals too narrow. The code was calculating quantiles twice. My fix preserves the model’s original predictions, and I added two regression tests to catch the issue.
 
 The maintainers [merged my fix](https://github.com/ibm-granite/granite-tsfm/pull/566) and [reported an improvement on GIFT-Eval](https://github.com/ibm-granite/granite-tsfm/pull/566#pullrequestreview-6241540593), with CRPS dropping from **0.487 to 0.481**.
+
+### Canonical
+
+- **Inference Snaps:** I updated the CLI guide to cover engine and model selection, output formats, and snap service commands. I validated 15 commands against the CLI help. [Merged PR #459](https://github.com/canonical/inference-snaps/pull/459)
+- **Charmed HPC:** I standardized table header capitalization across HPC documentation. [Merged PR #214](https://github.com/canonical/charmed-hpc-docs/pull/214)
 
 ## 🚀 Featured Projects
 
@@ -40,7 +49,6 @@ A synthetic clip shows how YOLOv8n detections become runway alerts. Eight tests 
 
 - **NVIDIA CUDA-Q Pulse — quantum simulation testing** — I proposed two regression cases for measurement-branch merging: equal durations with different drives, and delayed feedback. Both cases were included and credited to @oj9o in [draft PR #1133](https://github.com/NVIDIA/cudaq-pulse/pull/1133), following the [design discussion #874](https://github.com/NVIDIA/cudaq-pulse/issues/874). The implementation is still under review.
 
-- **Canonical Inference Snaps** — Updated the CLI guide to cover engine and model selection, output formats, and snap service commands. [Pull request #459](https://github.com/canonical/inference-snaps/pull/459)
 - **IBM AssetOpsBench** — Designed a benchmark scenario that tests whether an AI agent uses only sensor readings available at the time of a maintenance decision. [Pull request #741](https://github.com/IBM/AssetOpsBench/pull/741)
 - **AWS Labs GluonTS** — Wrote a regression test that checks whether saving and reloading a TiDE forecasting model preserves its quantile predictions. [Pull request #3376](https://github.com/awslabs/gluonts/pull/3376)
 - **Microsoft VS Code Python** — Proposed a fix that preserves test IDs when the Python extension rediscovers nested tests. [Pull request #26330](https://github.com/microsoft/vscode-python/pull/26330)
