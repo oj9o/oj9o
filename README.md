@@ -6,6 +6,10 @@ I work on computer vision, aviation operations and AI evaluation. I’m studying
 
 ## Merged open-source contributions
 
+### Microsoft — Data Formulator
+
+I contributed Arabic localization to Microsoft’s AI-powered data exploration tool, covering ten UI translation bundles and 23 connector setup guides. The work includes Arabic plural forms and mixed Arabic–English field names, while preserving the original interface layout. Verification covered **2,839 source strings** and **1,722 passing frontend tests**, plus a successful production build. [Merged PR #543](https://github.com/microsoft/data-formulator/pull/543)
+
 ### NVIDIA NeMo AutoModel
 
 I added a typed contract for diffusion resolution-bucket records, enabled strict type checking, and added a regression test for bucket lookup identity without changing selection or crop behavior. NVIDIA’s maintainer approved and merged the contribution after all 82 GitHub checks passed. [Merged PR #5368](https://github.com/NVIDIA-NeMo/Automodel/pull/5368)
@@ -45,8 +49,11 @@ A gate change can be observed before anyone publishes it. This benchmark checks 
 
 A synthetic clip shows how YOLOv8n detections become runway alerts. Eight tests cover scoring and include an end-to-end check across 24 frames. The repository also describes what would need measuring on real footage before a field trial. [Watch the demo and inspect the tests](https://github.com/oj9o/runway-ai-system)
 
-## Selected Open-Source Work
+## Selected open-source work in review
 
+- **M42 — HealthBench:** A proposed fix prevents malformed AI judge responses from silently becoming medical benchmark scores. Six regression tests pass with mocked judge responses; no clinical performance claim is made. [Open PR #1](https://github.com/m42-health/healthbench/pull/1)
+- **Google — XR Blocks:** Added English-to-Arabic translation to the offline captions demo with verified model assets and mixed-direction text handling. All 120 offline caption tests passed; desktop offline translation was verified. [Open PR #881](https://github.com/google/xrblocks/pull/881)
+- **Technology Innovation Institute (TII) — QIMMA:** Reported three reproducible Arabic benchmark aggregation problems involving metric validity and model identity. A local candidate fix passes nine synthetic regression tests; maintainer guidance is pending. [Open issue #3](https://github.com/tiiuae/QIMMA-leaderboard/issues/3)
 - **NVIDIA CUDA-Q Pulse — quantum simulation testing** — I proposed two regression cases for measurement-branch merging: equal durations with different drives, and delayed feedback. Both cases were included and credited to @oj9o in [draft PR #1133](https://github.com/NVIDIA/cudaq-pulse/pull/1133), following the [design discussion #874](https://github.com/NVIDIA/cudaq-pulse/issues/874). The implementation is still under review.
 
 - **IBM AssetOpsBench** — Designed a benchmark scenario that tests whether an AI agent uses only sensor readings available at the time of a maintenance decision. [Pull request #741](https://github.com/IBM/AssetOpsBench/pull/741)
