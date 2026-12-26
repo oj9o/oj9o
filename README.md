@@ -4,11 +4,30 @@
 
 I work on computer vision, aviation operations and AI evaluation. I’m studying applied AI at MBZUAI.
 
+## Featured contribution — NVIDIA CUDA-Q Pulse | Quantum simulation reliability
+
+**Adopted into NVIDIA CUDA-Q Pulse · Merged upstream on 26 December 2026**
+
+I proposed and experimentally validated two regression scenarios to prevent incorrect results when a quantum simulator combines measurement paths. My experiments showed why equal duration alone is not enough to safely merge paths and why a measurement result must be retained until its final use.
+
+| Regression scenario | Incorrect shortcut: maximum absolute entry error | Reference-consistent approach |
+| --- | ---: | ---: |
+| Equal-duration intervals with different drives (12 CPU cases) | 0.25 | < 6 × 10⁻¹⁴ |
+| Delayed measurement feedback (4 CPU cases) | ~0.32 | < 6 × 10⁻¹⁶ |
+
+Both proposed scenarios were incorporated as regression tests in the upstream implementation by another contributor. NVIDIA maintainer Anthony Santana publicly acknowledged my cases and merged the PR after **28 successful GitHub checks** (9 skipped, none failed). This is a credited technical contribution to the correctness of quantum process-map simulation, distinct from my separately authored merged PRs.
+
+[Original numerical experiments](https://github.com/NVIDIA/cudaq-pulse/issues/874#issuecomment-7706319437) · [Maintainer acknowledgement](https://github.com/NVIDIA/cudaq-pulse/pull/1133#issuecomment-7892173943) · [Merged implementation #1133](https://github.com/NVIDIA/cudaq-pulse/pull/1133) · [Regression tests in the merged change](https://github.com/NVIDIA/cudaq-pulse/pull/1133/files)
+
 ## Merged open-source contributions
 
 ### Microsoft — Data Formulator
 
 I contributed Arabic localization to Microsoft’s AI-powered data exploration tool, covering ten UI translation bundles and 23 connector setup guides. The work includes Arabic plural forms and mixed Arabic–English field names, while preserving the original interface layout. Verification covered **2,839 source strings** and **1,722 passing frontend tests**, plus a successful production build. [Merged PR #543](https://github.com/microsoft/data-formulator/pull/543)
+
+### Google — XR Blocks
+
+Added English-to-Arabic translation to the offline captions demo with verified model assets and mixed-direction text handling. All 120 offline caption tests passed; desktop offline translation was verified. [Merged PR #881](https://github.com/google/xrblocks/pull/881)
 
 ### NVIDIA NeMo AutoModel
 
@@ -52,9 +71,7 @@ A synthetic clip shows how YOLOv8n detections become runway alerts. Eight tests 
 ## Selected open-source work in review
 
 - **M42 — HealthBench:** A proposed fix prevents malformed AI judge responses from silently becoming medical benchmark scores. Six regression tests pass with mocked judge responses; no clinical performance claim is made. [Open PR #1](https://github.com/m42-health/healthbench/pull/1)
-- **Google — XR Blocks:** Added English-to-Arabic translation to the offline captions demo with verified model assets and mixed-direction text handling. All 120 offline caption tests passed; desktop offline translation was verified. [Open PR #881](https://github.com/google/xrblocks/pull/881)
 - **Technology Innovation Institute (TII) — QIMMA:** Reported three reproducible Arabic benchmark aggregation problems involving metric validity and model identity. A local candidate fix passes nine synthetic regression tests; maintainer guidance is pending. [Open issue #3](https://github.com/tiiuae/QIMMA-leaderboard/issues/3)
-- **NVIDIA CUDA-Q Pulse — quantum simulation testing** — I proposed two regression cases for measurement-branch merging: equal durations with different drives, and delayed feedback. Both cases were included and credited to @oj9o in [draft PR #1133](https://github.com/NVIDIA/cudaq-pulse/pull/1133), following the [design discussion #874](https://github.com/NVIDIA/cudaq-pulse/issues/874). The implementation is still under review.
 
 - **IBM AssetOpsBench** — Designed a benchmark scenario that tests whether an AI agent uses only sensor readings available at the time of a maintenance decision. [Pull request #741](https://github.com/IBM/AssetOpsBench/pull/741)
 - **AWS Labs GluonTS** — Wrote a regression test that checks whether saving and reloading a TiDE forecasting model preserves its quantile predictions. [Pull request #3376](https://github.com/awslabs/gluonts/pull/3376)
